@@ -7,10 +7,10 @@ export default {
   theme: {
     extend: {
       colors: {
-        bg: 'hsl(215, 40%, 95%)',
-        accent: 'hsl(160, 60%, 45%)',
-        primary: 'hsl(210, 80%, 50%)',
-        surface: 'hsl(0, 0%, 100%)',
+        'app-bg': 'hsl(215, 40%, 95%)',
+        'app-accent': 'hsl(160, 60%, 45%)',
+        'app-primary': 'hsl(210, 80%, 50%)',
+        'app-surface': 'hsl(0, 0%, 100%)',
       },
       borderRadius: {
         'sm': '6px',
@@ -26,9 +26,8 @@ export default {
         'card': '0 4px 12px hsla(210, 50%, 20%, 0.08)',
       },
       animation: {
-        'fade-in': 'fadeIn 200ms ease-in-out',
-        'slide-up': 'slideUp 200ms ease-in-out',
-      },
+        'bounce-slow': 'bounce 2s infinite',
+      }
     },
   },
   plugins: [],
